@@ -105,13 +105,6 @@ Microservices monitoring with AI-powered anomaly detection. AWS infrastructure (
 
 ---
 
-## Education
-
-- **2024 – present:** Computer Science Engineering Degree (final year), ENSA Marrakech
-- **2022 – 2024:** Integrated Preparatory Classes, ENSA Marrakech
-- **2021:** Baccalaureate in Mathematics Sciences A (Honors)
-
----
 
 ## Let's talk
 
