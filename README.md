@@ -41,6 +41,11 @@ End-to-end streaming ML system with a self-healing retraining loop.
 
 `Kafka` `Spark` `XGBoost` `SHAP` `Airflow` `MLflow` `DVC` `Prometheus` `Grafana`
 
+
+<p>
+  <img src="assets/frauds.png" />
+  <img src="assets/psi.png" />
+</p>
 ---
 
 ### [RecSys Engine: Hybrid ML Recommendation Platform](https://github.com/Yham10/recsys-engine)
@@ -53,6 +58,10 @@ PFA internship project at Code212 (Marrakech), Jul–Sep 2026.
 
 `PyTorch` `FAISS` `Feast` `Redis` `Kafka` `Airflow` `FastAPI` `MLflow`
 
+
+<p>
+  <img src="assets/recSys.png" />
+</p>
 ---
 
 ### [OkaneTransfer: Money Transfer Platform](https://github.com/Yham10/okane-transfer)
@@ -60,6 +69,14 @@ Secure transfers with JWT auth, RBAC, and KYC/AML workflows. Mobile Money integr
 
 `Spring MVC` `Angular` `PostgreSQL` `JWT` `Docker`
 
+
+<p>
+  <img src="assets/login_okanT.png" />
+  <img src="assets/admin.png" />
+  <img src="assets/dashboard.png" />
+  <img src="assets/transfer.png" />
+  <img src="assets/2nd.png" />
+</p>
 ---
 
 ### [CloudShadow: Server Monitoring Platform](https://github.com/Yham10/CloudShadow)
@@ -81,24 +98,9 @@ Microservices monitoring with AI-powered anomaly detection. AWS infrastructure (
 | **Databases** | PostgreSQL · Oracle DBA · MySQL · MongoDB · Redis |
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white" />
+  <img src="assets/overview1.png" />
+  <img src="assets/graphs.png" />
+  <img src="assets/Screenshot 2026-06-09 215624.png" />
 </p>
 
 ---
